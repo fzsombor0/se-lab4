@@ -1,0 +1,2 @@
+GT4500,0,0,1,0
+TORPEDO,SINGLE # the secondary cannon fires correctly, as the first cannon is empty
